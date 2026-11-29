@@ -78,3 +78,7 @@ details.en > summary {
 }
 details.en .content { direction: ltr; text-align: left; }
 footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 0 16px 32px; }
+
+/* קישורים ארוכים נשברים בשורה במסכים צרים — מונע גלילה אופקית */
+main a, .ltr { overflow-wrap: anywhere; word-break: break-word; }
+main { overflow-wrap: break-word; }
